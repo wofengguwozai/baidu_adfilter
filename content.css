@@ -1,0 +1,8 @@
+/*
+ * 百度广告过滤器 - 注入样式
+ * content.js 识别出广告结果后会加上 data-baidu-ad-filter="1"，
+ * 这里把它彻底隐藏（优先于百度自身的 display 规则）。
+ */
+[data-baidu-ad-filter="1"] {
+  display: none !important;
+}
